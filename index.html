@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قشنگ‌ترین اتفاق زندگیم 💗</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Tahoma,sans-serif;
+ background:linear-gradient(135deg,#fff5f9,#fbd9e8);
+ color:#75445a;
+ text-align:center;
+}
+section{
+ max-width:700px;
+ margin:25px auto;
+ padding:30px 20px;
+ background:#ffffffdd;
+ border-radius:25px;
+ box-shadow:0 5px 25px #d98aa833;
+}
+h1,h2{color:#c45d88}
+button{
+ background:#d978a1;
+ color:white;
+ border:0;
+ border-radius:25px;
+ padding:13px 24px;
+ font-size:16px;
+ margin:12px;
+ cursor:pointer;
+}
+.hidden{display:none}
+.gift{
+ font-size:100px;
+ cursor:pointer;
+ margin:20px;
+ transition:.5s;
+}
+.gift:hover{transform:scale(1.1)}
+.letter{
+ text-align:right;
+ line-height:2.4;
+ font-size:15px;
+}
+.photos{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:15px;
+}
+.photo{
+ width:45%;
+ min-width:220px;
+ padding:10px;
+ background:white;
+ box-shadow:0 4px 15px #d98aa833;
+}
+.photo img{width:100%;border-radius:8px}
+.cake{font-size:100px}
+.heart{font-size:90px;color:#e77ba5}
+</style>
+</head>
+
+<body>
+
+<section id="home">
+<h1>قشنگ‌ترین اتفاق زندگیم 💗</h1>
+<p>این هدیه شاید کوچیک باشه، ولی تمام قلبم توشه... 💌</p>
+<div class="gift" onclick="openGift()">🎁</div>
+<p>برای باز کردن هدیه روی جعبه بزن</p>
+<div id="giftText" class="hidden">
+<h2>تولدت مبارک پسر قشنگم! ❤️</h2>
+<button onclick="next('letter')">باز کردن نامه 💌</button>
+</div>
+</section>
+
+<section id="letter" class="hidden">
+<h2>برای قشنگ‌ترین اتفاق زندگیم... ❤️</h2>
+<div class="letter">
+<p>اول از همه تولدت مبارک، پسر قشنگم!</p>
+<p>نمی‌دونم از کجای این همه حرف شروع کنم؛ از روزی که به دنیا اومدی و دنیا یکی مثل تو رو به خودش دید، یا از روزی که وارد زندگی من شدی و یه گوشه از دنیای من رو برای همیشه تغییر دادی...</p>
+<p>می‌دونی؟ امسال تولدت برای من یه حس دیگه داره. چون چند روز قبل از تولدت، ما به دو سال کنار هم بودنمون هم می‌رسیم. ۲۳ خرداد، دو سال از روزی می‌گذره که قصه‌مون شروع شد. دو سالی که برای من پر از خاطره، اتفاق، خنده، ناراحتی، آشتی، دلتنگی و هزار تا حس مختلفه.</p>
+<p>ما رابطه‌ای رو تجربه کردیم که همیشه آسون نبوده. فاصله بینمون، شهرهای جدا، روزهایی که دلمون می‌خواسته کنار هم باشیم ولی فقط به شنیدن صدای هم قانع شدیم...</p>
+<p>ولی با وجود همه این فاصله‌ها، ما هنوز اینجاییم.</p>
+<p>شاید نتونستیم مثل خیلی از آدما خاطره‌های معمولی کنار هم بسازیم؛ اما این دلیل نمی‌شه چیزی که بینمونه کم‌ارزش باشه. ما با صبر کردن، با حرف زدن و با انتخاب دوباره همدیگه، برای رابطه‌مون ارزش قائل شدیم.</p>
+<p>من به این دو سال افتخار می‌کنم. به تمام روزهایی که گذشت و به تمام سختی‌هایی که پشت سر گذاشتیم.</p>
+<p>امیدوارم سال جدید زندگیت پر از اتفاق‌های خوب، موفقیت، آرامش، سلامتی و رسیدن به تمام آرزوهایی باشه که توی دلت داری.</p>
+<p>و من؟ من آرزو می‌کنم روزی برسه که دیگه برای دیدن همدیگه مجبور نباشیم کیلومترها فاصله رو تحمل کنیم؛ روزی که بتونیم کنار هم باشیم و برای تمام روزهایی که از هم دور بودیم خاطره بسازیم.</p>
+<p>تولدت مبارک قشنگ‌ترین اتفاق زندگیم.</p>
+<p>دوستت دارم، بیشتر از چیزی که توی این چند خط جا بشه. ❤️</p>
+<p>با تمام عشق، از طرف دختری که از دور هم به بودنت دلگرمه... 💌</p>
+</div>
+<button onclick="next('gallery')">دیدن عکس‌هامون 📷</button>
+</section>
+
+<section id="gallery" class="hidden">
+<h2>قاب‌های دونفره‌مون ❤️</h2>
+<div class="photos">
+<div class="photo">
+<img src="photo1.jpg" alt="عکس دونفره اول">
+<p>بعضی لحظه‌ها رو دلت می‌خواد برای همیشه نگه داری... ❤️</p>
+</div>
+<div class="photo">
+<img src="photo2.png" alt="عکس دونفره دوم">
+<p>یکی از قشنگ‌ترین قاب‌های قصه دونفره‌مون... 🥹</p>
+</div>
+</div>
+<p>این فقط دو تا عکسه از بین تمام لحظه‌هایی که دلم می‌خواست کنارت ثبت کنم... هنوز کلی خاطره قشنگ مونده که باید با هم بسازیم.</p>
+<button onclick="next('birthday')">کیک تولدت 🎂</button>
+</section>
+
+<section id="birthday" class="hidden">
+<h2>۱۸ سالگیت مبارک! 🎂</h2>
+<div class="cake">🎂</div>
+<div id="candles">🕯️ 🕯️</div>
+<button onclick="blow()">فوت کردن شمع‌ها 💨</button>
+<p id="wish" class="hidden">امیدوارم تمام آرزوهای قشنگت یکی‌یکی واقعی بشن. ❤️</p>
+<button id="lastButton" class="hidden" onclick="next('ending')">پیام آخر 💌</button>
+</section>
+
+<section id="ending" class="hidden">
+<div class="heart">♥</div>
+<h2>تولدت مبارک، عشق من ❤️</h2>
+<p>فاصله هرچقدر هم زیاد باشه، تو همیشه یکی از قشنگ‌ترین قسمت‌های دنیای منی...</p>
+<h2>پایان سورپرایز، آغاز کلی خاطره قشنگ‌تر 💗</h2>
+</section>
+
+<script>
+function openGift(){
+ document.getElementById("giftText").classList.remove("hidden");
+}
+function next(id){
+ document.getElementById(id).classList.remove("hidden");
+ document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+function blow(){
+ document.getElementById("candles").innerHTML="✨";
+ document.getElementById("wish").classList.remove("hidden");
+ document.getElementById("lastButton").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
